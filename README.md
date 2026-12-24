@@ -1,85 +1,232 @@
-# 全域数据效率与 AI 自动化浏览器插件（星辰数科）
+<div align="center">
 
-> 一站式 **Chrome / Edge（Manifest V3）** 效率扩展工具：覆盖 **18 大国内外社媒、跨境电商与创作者平台**，集 **多平台数据采集导出、AI 工作流智能评论回复、多平台自动发视频/发图文、BI 可视化分析大屏** 于一体，支持本地海量存储与多标签页独立任务隔离。
+<img src="images/logo.png" width="112" alt="全域数据采集与AI创作神器 Logo" />
 
-- **官方产品主页**：[https://luhalu.cn/doc/plugin](https://luhalu.cn/doc/plugin)
-- **完整图文教程**：[https://luhalu.cn/doc/plugin-guide.html](https://luhalu.cn/doc/plugin-guide.html)
-- **官方文档中心**：[https://luhalu.cn/doc](https://luhalu.cn/doc)
+# 全域数据采集与AI创作神器
 
----
+<h3>把 17 大社媒、跨境与创作者平台，装进你的 Chrome / Edge 原生侧边栏</h3>
 
-## 📥 最新版高速下载（三平台实时同步）
+<p>
+  <a href="https://luhalu.cn/doc/plugin.html">
+    <img src="images/badge_cta.svg" height="34" alt="觉得好用？点右上角 Star 支持持续迭代" />
+  </a>
+</p>
 
-为保证国内外用户均可免服务器限速高速下载，安装包均托管在以下三个平台的 **Releases（发行版）** 中，任选访问最快的渠道即可：
+<p>
+  <img src="images/badges_row.svg" height="24" alt="v1.2.2 · Chrome/Edge MV3 · 17 大核心平台 · WXT + Vue 3 + TS · 官方图文手册" />
+</p>
 
-| 下载渠道 | 适用网络 | 最新版直达入口 |
+<p><a href="https://luhalu.cn/doc/intro-plugin.html">产品详细介绍</a> · <a href="https://luhalu.cn/doc/plugin.html">官网试用引导</a> · <a href="https://luhalu.cn/doc/plugin-guide.html">完整图文教程</a> · <a href="https://gitcode.com/luhalucn/social-media-collector/releases">国内高速下载</a> · <a href="https://github.com/luhalucn/social-media-collector/releases/latest">GitHub 下载</a> · <a href="https://luhalu.cn/doc/products.html">全部产品中心</a></p>
+
+<p><strong>全域数据采集与AI创作神器</strong> 是一款基于 <strong>WXT + Vue 3 + TypeScript + Element Plus</strong> 构建的 Chrome / Edge 浏览器扩展（Manifest V3）。无需部署复杂爬虫集群，即可在浏览器原生侧边栏中一站式完成<strong>国内社媒电商采集、欧美跨境出海选品、4 大创作者平台 AI 自动发布、评论获客工作流与本地 BI 词云报表导出</strong>，并原生支持通过 WebSocket / MCP 接入外部 AI 智能体。</p>
+
+<br />
+
+<table>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h4>🇨🇳 国内社媒采集</h4>
+      <sub>抖音 · 哔哩哔哩 · 小红书<br />淘宝/天猫 · 京东全链路提取</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h4>🌍 欧美跨境选品</h4>
+      <sub>TikTok · Amazon · eMAG<br />Cdiscount · ManoMano · BOL · Fyndiq</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h4>✍️ AI 创作自动发布</h4>
+      <sub>抖音 / 小红书 / 视频号 / CSDN<br />成文出卡 + 拟人注入一键发布</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="33%" align="center" valign="top">
+      <h4>🤖 评论获客工作流</h4>
+      <sub>智谱 GLM-4-Flash / OpenAI / AGY<br />跨行业动态意向裁决与自动回复</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h4>🛡️ 分流代理与防封</h4>
+      <sub>PAC 按平台独立 HTTP 代理<br />多标签主从隔离 · 验证码自愈</sub>
+    </td>
+    <td width="33%" align="center" valign="top">
+      <h4>📊 BI 大屏与 MCP 桥接</h4>
+      <sub>IndexedDB 海量存储 · 流式 Excel<br />WebSocket 遥控 · Webhook 推送</sub>
+    </td>
+  </tr>
+</table>
+
+<p><code>本地存储优先</code> · <code>无损覆盖升级</code> · <code>17 大平台微内核</code> · <code>原生 Side Panel</code></p>
+
+</div>
+
+<br />
+
+## 界面演示
+
+> 以下均为插件真实运行界面截图（无示意图）。
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <sub>账号中心、新手引导与双端会员矩阵</sub><br />
+      <img src="images/showcase_popup_center.png" width="100%" alt="账号与会员中心" />
+    </td>
+    <td width="50%" align="center">
+      <sub>全域 AI 大模型中枢（智谱 / OpenAI / 本地中枢）</sub><br />
+      <img src="images/showcase_ai_settings.png" width="100%" alt="AI 大模型配置" />
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <sub>PAC 按平台分流 HTTP / HTTPS 代理配置</sub><br />
+      <img src="images/showcase_proxy_settings.png" width="100%" alt="按平台分流代理" />
+    </td>
+    <td width="50%" align="center">
+      <sub>全域 Webhook 推送、浏览器 API 与 MCP / Skill 中枢</sub><br />
+      <img src="images/showcase_api_hub.png" width="100%" alt="API 与 MCP 中枢" />
+    </td>
+  </tr>
+</table>
+
+<br />
+
+## 核心特性全景
+
+<p align="center">
+  <img src="images/feature_mindmap.svg" alt="全域数据采集与AI创作神器功能全景图" width="100%" />
+</p>
+
+### 功能速览
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🇨🇳 国内社媒与电商采集 (5 站)</h4>
+      <ul>
+        <li><b>抖音</b>：搜索/主页/评论采集、无水印直链、AI 评论回复</li>
+        <li><b>哔哩哔哩</b>：搜索翻页、UP主空间、Shadow DOM 楼中楼穿透</li>
+        <li><b>小红书</b>：大概/详细双引擎、起始序号续采、已采免点跳过</li>
+        <li><b>淘宝 / 天猫 &amp; 京东</b>：商品、店铺、评价多维度提取与直链净化</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🌍 欧美跨境出海选品 (7 站)</h4>
+      <ul>
+        <li><b>TikTok</b>：视频/主页/图文/评论采集、多语言导出与 AI 回复</li>
+        <li><b>Amazon</b>：<code>/sp?seller=ID</code> 真实商家档案提取与 31 列报表</li>
+        <li><b>泛欧 5 站</b>：eMAG · Cdiscount · ManoMano · BOL · Fyndiq</li>
+        <li>多国货币清洗、类目规格分析图表与页数/深采精细控制</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>✍️ AI 创作者自动发布 (4 站)</h4>
+      <ul>
+        <li><b>抖音创作者</b>：1080×1440 Canvas 大字报与深度长文双模式</li>
+        <li><b>小红书创作者</b>：AI 图文规划、卡片录入、排版与自动发布</li>
+        <li><b>微信视频号</b>：Wujie Shadow DOM 上传、短标题合规注入</li>
+        <li><b>CSDN 创作者</b>：Markdown 拟人注入、元数据配置与发布</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🤖 智能获客与工作流引擎</h4>
+      <ul>
+        <li>默认推荐<b>智谱 GLM-4-Flash</b>（免费高可用），兼容 OpenAI / 本地中枢</li>
+        <li>内置<b>小智能体工作流方案中心</b>，支持导入导出（自动脱敏 Key）</li>
+        <li>AI 100% 动态裁决意向并克制答疑，杜绝生硬推销词被限频</li>
+        <li>联动 <b>Google Gemini</b> 网页端直接发消息与流式回复捕获</li>
+      </ul>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🛡️ 防风控与多标签隔离</h4>
+      <ul>
+        <li>真实 Chrome <code>tabId</code> 主从归属隔离，防多开抢跑与卸载误杀</li>
+        <li>PAC 按平台独立分流代理，跨境走代理、国内日常保持直连</li>
+        <li>验证码自动暂停并蜂鸣红框提醒，手动滑过后 1 秒无缝续采</li>
+        <li>Draft.js 安全 <code>DataTransfer</code> 粘贴，防评论区崩溃</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h4>📊 BI 数据大屏与外部联动</h4>
+      <ul>
+        <li>本地 IndexedDB 海量持久化存储，支持断点续采与复合索引去重</li>
+        <li>内置 ECharts BI 统计与词云大屏，一键流式导出 Excel / CSV</li>
+        <li>WebSocket 优先长连接桥接「插件中枢软件」，受阻自动回退长轮询</li>
+        <li>开放 Webhook 实时推送与 MCP / Skill 工具接口，供 AI 智能体调用</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### 17 大核心平台能力矩阵
+
+| 分类 | 平台 | 核心能力 |
+| :--- | :--- | :--- |
+| **国内社媒与电商 (5)** | 抖音、哔哩哔哩、小红书、淘宝/天猫、京东 | 关键词/主页/单品批量采集、楼中楼评论展开、无水印直链、历史已采免点击跳过、跨子域同步 |
+| **欧美跨境出海 (7)** | TikTok、Amazon、eMAG、Cdiscount、ManoMano、BOL、Fyndiq | 多国站点翻页、Amazon 真实商家主页提取、多语言/多币种清洗、规格图表、31 列标准导出 |
+| **AI 创作者发布 (4)** | 抖音创作者、小红书创作者、微信视频号、CSDN | 主题自动成文、Canvas 大字报渲染、Shadow DOM 跨 Realm 注入、热词/BGM 关联、一键发布 |
+| **AI 对话与捕获 (1)** | Google Gemini (`gemini.google.com`) | 直接操控网页端发送消息、实时监测生成完成态并自动捕获完整回复 |
+
+<details>
+<summary>展开完整技术规格与架构亮点</summary>
+
+<br />
+
+- **微内核模块化架构**：17 个平台均以自描述 Manifest 模块组织于 `src/platforms/`，新增平台无需耦合核心调度器。
+- **双环境隔离与安全性**：MAIN World 拦截器仅负责无侵入数据捕获，严禁调用 `console.warn/error` 污染扩展错误面板；Content Script 与 Side Panel 通过独立消息协议通信，禁止侧边栏直接操作宿主 DOM。
+- **高可靠评论自动回复**：针对 Draft.js / 富文本编辑器构造完整 `DataTransfer` 剪贴板粘贴事件与激活态防抖，杜绝直接修改 DOM 引发的 React `ErrorBoundary` 崩溃；并内置防重记录库，清空采集数据时严格保护 `replied_videos`。
+- **小红书防风控机制**：任务行支持末尾起始序号（如 `https://xhslink.cn/... 50`），进入详情点击前自动比对本地数据库跳过已采笔记，降低 `300013` 风控概率。
+- **主从标签页归属隔离**：所有跨页批量任务通过真实 Chrome `tabId` 盖章绑定，即使右键复制标签页（Duplicate Tab）也能严格隔离任务，关闭副标签页绝不会误杀主标签运行中任务。
+- **跨通道 AI 与工作流**：Content Script 自动走 Background IPC 穿透访问本地中枢，避免宿主页面 Mixed Content / CORS 阻断；JSON 解析节点遵循 Fail-Closed 安全原则。
+- **回归测试体系**：内置 `test:auth`、`test:ai`、`test:tab-isolation`、`test:url`、`test:douyin`、`test:xhs`、`test:tiktok`、`test:bilibili`、`test:amazon` 等多模块自动化测试套件。
+
+</details>
+
+<br />
+
+## 下载安装与 3 步快速上手
+
+### 1. 最新版高速下载（三平台 Releases 实时同步）
+
+| 下载渠道 | 适用网络 | 最新版 `chrome-mv3.zip` 入口 |
 | :--- | :--- | :--- |
 | **GitCode（CSDN / AtomGit）** | 🇨🇳 国内推荐（高速直连） | [前往 GitCode Releases 下载](https://gitcode.com/luhalucn/social-media-collector/releases) |
 | **Gitee（码云）** | 🇨🇳 国内备用镜像 | [前往 Gitee Releases 下载](https://gitee.com/luhalucn/social-media-collector/releases) |
-| **GitHub（主仓库）** | 🌍 全球 / 海外 / 跨境网络 | [前往 GitHub Releases 下载](https://github.com/luhalucn/social-media-collector/releases) |
+| **GitHub（主仓库）** | 🌍 全球 / 海外 / 跨境网络 | [前往 GitHub Releases 下载](https://github.com/luhalucn/social-media-collector/releases/latest) |
 
-> 本仓库为**官方发行与文档仓库**，仅用于发布最新安装包、使用文档与更新日志。
+### 2. ZIP 压缩包安装与无损覆盖升级
 
----
+1. 从上方任一 **Releases** 入口下载最新版 `chrome-mv3.zip`（也可在 **[官网试用引导页](https://luhalu.cn/doc/plugin.html)** 查看新手图文步骤），解压至固定目录（如 `D:\Tools\chrome-mv3`）。
+2. 打开 Chrome `chrome://extensions/`（或 Edge `edge://extensions/`），开启右上角 **「开发者模式」**。
+3. 点击左上角 **「加载已解压的扩展程序」**，选择解压后的 `chrome-mv3` 文件夹，并将插件图标固定到工具栏。
+4. **版本无损升级**：下载新版 ZIP 直接解压覆盖原目录，在扩展管理页点击刷新图标即可，**本地数据、AI 配置与登录态全量保留**。
 
-## 🌟 核心亮点能力
+### 3. 三步开始采集 / 创作
 
-### 1. AI 智能评论回复与可视化工作流
-- **多平台智能互动**：支持 **抖音、小红书、TikTok** 评论区 AI 意向识别、智能评论回复与自动主评，内置防重记录与拟人化交互防风控策略。
-- **小智能体工作流方案中心**：内置可视化多节点工作流引擎，支持跨行业自定义提示词、条件裁决与方案一键导入/导出分享。
-- **多 AI 引擎接入**：支持云端大模型 API 与本地 AI / 视频生成中枢（WebSocket 双向桥接）协同调度。
+1. **打开目标网站并登录**：进入任意支持的 17 大平台网页，点击插件弹窗完成扫码登录（可按需领取试用时长）。
+2. **唤出原生侧边栏**：点击网页右侧边缘悬浮球（可上下拖拽）或打开浏览器 Side Panel，自动加载当前平台专属控制台。
+3. **运行任务与导出**：输入关键词 / 主页链接 / 创作主题并点击开始；完成后一键查看 BI 词云大屏并导出 `.xlsx` / `.csv`。
 
-### 2. AI 自动创作与一键发视频 / 发图文
-- **抖音创作者中心**：支持 AI 图文卡片（前端 1080×1440 高清大字报渲染）与深度长文双模式自动排版、爆款 BGM 与热点词自动关联及发布。
-- **小红书创作者平台**：支持 AI 图文笔记内容规划、卡片自动录入排版与全自动发布。
-- **微信视频号创作助手**：支持本地成片自动上传、合规短标题校验与自动发表。
-- **CSDN 创作者助手**：支持 Markdown 内容自动注入、元数据配置与全自动发布。
+## 生态联动
 
-### 3. 18 大平台数据效率采集与 BI 大屏
-- **内置 BI 数据分析大屏**：采集完成即可在插件内查看趋势图表、词云与多维指标统计。
-- **海量本地存储与流式导出**：基于浏览器本地 IndexedDB 持久化存储，支持 **Excel (.xlsx) / CSV** 一键流式导出。
-- **主从标签页任务隔离**：支持同时打开多个标签页互不干扰，关闭副标签不会误停主任务；支持批量关键词/主页/单品链接队列调度与断点续采。
-
----
-
-## 🗺️ 支持的 18 大平台一览
-
-| 类别 | 覆盖平台 | 核心功能 |
+| 产品 | 定位 | 协同方式 |
 | :--- | :--- | :--- |
-| **国内社媒与电商 (6)** | 抖音、小红书、哔哩哔哩 (B站)、淘宝/天猫、京东、BOSS直聘 | 搜索/主页/商品/职位采集、楼中楼评论提取、起始序号与历史去重、AI 智能评论回复 |
-| **欧美跨境出海 (7)** | TikTok 国际版、Amazon 亚马逊、eMAG、Cdiscount、ManoMano、BOL、Fyndiq | 跨境选品列表与详情补全、Amazon 真实商家主页 (`/sp?seller=`) 提取与 31 列导出、TikTok 多语言评论与 AI 回复 |
-| **AI 创作者自动发布 (4)** | 抖音创作者中心、小红书创作者平台、微信视频号创作助手、CSDN 创作者助手 | AI 图文卡片渲染、长文/Markdown 自动填充、视频成片自动上传与发表 |
-| **AI 对话自动化 (1)** | Google Gemini | 网页端自动发送指令并捕获完整流式回复，可与本地中枢联动 |
+| **全域数据采集与AI创作神器**（本项目） | 浏览器侧采集 / 获客 / 创作执行端 | 原生 Side Panel 操作 17 大平台，通过 WebSocket 连接插件中枢 |
+| **[插件中枢软件 · AI 与视频生成工作台](https://luhalu.cn/doc/ai-video.html)** | 本地 AI 网关 + 视频生产 + MCP 中枢 | 提供 82+ 工具调度、本地 AI 生成、自动出片回传发布 |
+| **[亚马逊商家详细信息采集软件](https://luhalu.cn/doc/amazon.html)** | 桌面端 24 国亚马逊商家深采引擎 | 补充大规模并发、AOD 跟卖与独立代理池批处理场景 |
 
----
+## 技术交流与定制支持
 
-## 🛠️ 3 步快速安装与无损升级
-
-支持 **Google Chrome**、**Microsoft Edge** 及其他 Chromium 内核浏览器：
-
-1. **下载解压**：从上方任意 Releases 入口下载最新版 `chrome-mv3.zip`，解压到一个**固定文件夹**（例如 `D:\Tools\chrome-mv3`，请勿随意删除该目录）。
-2. **开启开发者模式**：在浏览器地址栏输入 `chrome://extensions/`（Edge 浏览器输入 `edge://extensions/`），打开右上角的 **「开发者模式」** 开关。
-3. **加载插件**：点击左上角 **「加载已解压的扩展程序」**，选择刚刚解压出来的 `chrome-mv3` 文件夹即可完成安装。
-
-> **无损覆盖升级技巧**：后续发布新版本时，只需下载新版 `chrome-mv3.zip` **直接解压覆盖原文件夹**，再回到浏览器扩展管理页点击插件卡片右下角的 **刷新图标** 即可——本地已采集数据、工作流方案与登录状态会全部保留，无需重新配置。
-
----
-
-## ❓ 常见问题
-
-- **为什么推荐下载 ZIP 解压安装，而不是直接拖入 CRX？**
-  ZIP 解压目录加载在 Chrome / Edge 浏览器中稳定性最好，不会因商店策略被禁用，且后续覆盖升级能 100% 保留本地 IndexedDB 数据。
-- **采集的数据会上传到外部服务器吗？**
-  不会。所有采集到的业务数据均保存在你本机浏览器的 IndexedDB 中，支持离线查看与本地导出 Excel/CSV。
-- **支持定制其他平台或专属自动化脚本吗？**
-  支持。详见下方联系方式。
-
----
-
-## 🤝 关于星辰数科 & 技术定制
-
-**星辰数科**专注 **AI 应用与智能体开发、浏览器扩展插件、自动化办公脚本及多平台数据效率工具定制**。
-
-- **官方网站与使用文档**：[https://luhalu.cn](https://luhalu.cn) ｜ [插件图文手册](https://luhalu.cn/doc/plugin-guide.html)
-- **问题反馈与需求建议**：欢迎直接在本仓库提交 [Issues](https://github.com/luhalucn/social-media-collector/issues)
-- **更多效率软件**：访问主页 [github.com/luhalucn](https://github.com/luhalucn) / [gitcode.com/luhalucn](https://gitcode.com/luhalucn) / [gitee.com/luhalucn](https://gitee.com/luhalucn) 获取最新工具发布。
+<table>
+  <tr>
+    <td width="168" align="center">
+      <img src="images/wechat_contact_qr.jpg" width="148" alt="微信联系二维码" />
+    </td>
+    <td>
+      <h3>联系作者 · 交流与定制</h3>
+      <p>欢迎扫码添加微信，获取最新安装包、使用答疑、问题反馈，或咨询 <b>AI 程序定制 / 数据采集脚本 / 工作流集成</b>。</p>
+      <p>官方手册中心：<a href="https://luhalu.cn/doc/">https://luhalu.cn/doc/</a> &nbsp;·&nbsp; 插件图文教程：<a href="https://luhalu.cn/doc/plugin-guide.html">plugin-guide.html</a></p>
+    </td>
+  </tr>
+</table>
