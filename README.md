@@ -16,7 +16,7 @@
   <img src="images/badges_row.svg" height="24" alt="v1.2.2 · Chrome/Edge MV3 · 17 大核心平台 · WXT + Vue 3 + TS · 官方图文手册" />
 </p>
 
-<p><a href="https://luhalu.cn/doc/intro-plugin.html">产品详细介绍</a> · <a href="https://luhalu.cn/doc/plugin.html">官网试用引导</a> · <a href="https://luhalu.cn/doc/plugin-guide.html">完整图文教程</a> · <a href="https://gitcode.com/luhalucn/social-media-collector/releases">国内高速下载</a> · <a href="https://github.com/luhalucn/social-media-collector/releases/latest">GitHub 下载</a> · <a href="https://luhalu.cn/doc/products.html">全部产品中心</a></p>
+<p><a href="https://luhalucn.github.io/social-media-collector/">官网展示页 (GitHub Pages)</a> · <a href="https://luhalu.cn/doc/intro-plugin.html">产品详细介绍</a> · <a href="https://luhalu.cn/doc/plugin-guide.html">完整图文教程</a> · <a href="https://www.bilibili.com/video/BV1iNSjzmEpr/">B站视频演示</a> · <a href="https://gitcode.com/luhalucn/social-media-collector/releases">国内高速下载</a> · <a href="https://github.com/luhalucn/social-media-collector/releases/latest">GitHub 下载</a></p>
 
 <p><strong>全域数据采集与AI创作神器</strong> 是一款基于 <strong>WXT + Vue 3 + TypeScript + Element Plus</strong> 构建的 Chrome / Edge 浏览器扩展（Manifest V3）。无需部署复杂爬虫集群，即可在浏览器原生侧边栏中一站式完成<strong>国内社媒电商采集、欧美跨境出海选品、4 大创作者平台 AI 自动发布、评论获客工作流与本地 BI 词云报表导出</strong>，并原生支持通过 WebSocket / MCP 接入外部 AI 智能体。</p>
 
@@ -40,7 +40,7 @@
   <tr>
     <td width="33%" align="center" valign="top">
       <h4>🤖 评论获客工作流</h4>
-      <sub>智谱 GLM-4-Flash / OpenAI / AGY<br />跨行业动态意向裁决与自动回复</sub>
+      <sub>智谱 GLM-4-Flash / OpenAI / 本地中枢<br />跨行业动态意向裁决与自动回复</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <h4>🛡️ 分流代理与防封</h4>
@@ -56,6 +56,15 @@
 <p><code>本地存储优先</code> · <code>无损覆盖升级</code> · <code>17 大平台微内核</code> · <code>原生 Side Panel</code></p>
 
 </div>
+
+<br />
+
+## 视频演示与保姆级教程
+
+| 视频类型 | 标题 | 观看入口 |
+| :--- | :--- | :--- |
+| **官方宣传片** | 告别手动复制粘贴！17+ 主流平台批量采集 + AI 自动发布，装进浏览器侧边栏 | [前往 B 站观看](https://www.bilibili.com/video/BV1iNSjzmEpr/) |
+| **抖音保姆级教程 01** | 某音数据采集 + AI 评论获客全攻略：6 维筛选 / 智能体编排 / 54 列导出 | [前往 B 站观看](https://www.bilibili.com/video/BV1zZSLzpERo/) |
 
 <br />
 
