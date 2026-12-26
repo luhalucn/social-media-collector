@@ -59,6 +59,15 @@
 
 <br />
 
+## 📊 真实导出表头样例（抖音 54 列 · 小红书 61 列 · TikTok 52 列 · Amazon 46 列）
+
+无需安装即可先查看插件导出 Excel 的字段丰富度（表头直取自真实导出模块，数据为脱敏演示值）：
+
+- 👉 **[在线展开完整字段清单（sample-data/README.md）](sample-data/README.md)**
+- 📥 **[下载 5-Sheet 美化 Excel 样例（plugin_export_schema_showcase.xlsx）](sample-data/plugin_export_schema_showcase.xlsx)**
+
+<br />
+
 ## 🎁 免费开源资源：5 大行业 AI 评论回复 Prompt 模板集
 
 即使暂不使用本插件，也可以直接免费收藏复用我们打磨好的 **[跨行业 AI 评论区智能回复 Prompt 模板集](open-templates/ai-reply-prompts.md)**（双阶段意图判别 + 去 AI 化短句回复，覆盖软件定制、跨境电商、餐饮门店、法律财税与美妆护肤 5 大行业）。觉得有用欢迎点右上角 **★ Star** 收藏！
@@ -76,7 +85,12 @@
 
 ## 界面演示
 
-> 以下均为插件真实运行界面截图（无示意图）。
+> 以下均为插件真实运行界面截图与侧边栏交互全景（无外链图床，多端永不裂图）。
+
+<p align="center">
+  <sub>Chrome 原生侧边栏与悬浮球双态控制台（采集 · AI 获客 · 4 平台发布 · BI 导出）</sub><br />
+  <img src="images/showcase_sidepanel.png" width="100%" alt="Chrome 原生侧边栏与悬浮球控制台" />
+</p>
 
 <table>
   <tr>
