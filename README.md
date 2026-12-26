@@ -227,15 +227,24 @@
 
 ## 技术交流与定制支持
 
+欢迎加入交流群或添加作者微信，获取最新安装包、使用答疑、问题反馈，或咨询 **AI 程序定制 / 数据采集脚本 / 工作流集成**。
+
+- **QQ 交流群**：`1132553822`（数据采集运营插件交流群）
+- **官方手册中心**：[https://luhalu.cn/doc/](https://luhalu.cn/doc/) ｜ **插件图文教程**：[plugin-guide.html](https://luhalu.cn/doc/plugin-guide.html)
+
 <table>
   <tr>
-    <td width="168" align="center">
-      <img src="images/wechat_contact_qr.jpg" width="148" alt="微信联系二维码" />
+    <td width="33%" align="center">
+      <img src="images/wechat_contact_qr.jpg" width="160" alt="作者微信二维码" /><br />
+      <sub><b>作者微信</b>（长期有效）</sub>
     </td>
-    <td>
-      <h3>联系作者 · 交流与定制</h3>
-      <p>欢迎扫码添加微信，获取最新安装包、使用答疑、问题反馈，或咨询 <b>AI 程序定制 / 数据采集脚本 / 工作流集成</b>。</p>
-      <p>官方手册中心：<a href="https://luhalu.cn/doc/">https://luhalu.cn/doc/</a> &nbsp;·&nbsp; 插件图文教程：<a href="https://luhalu.cn/doc/plugin-guide.html">plugin-guide.html</a></p>
+    <td width="33%" align="center">
+      <img src="images/qq_group_qr.jpg" width="160" alt="QQ 交流群二维码" /><br />
+      <sub><b>QQ 交流群</b>（群号 <code>1132553822</code>）</sub>
+    </td>
+    <td width="33%" align="center">
+      <img src="images/wechat_group_qr.jpg" width="160" alt="微信交流群二维码" /><br />
+      <sub><b>微信交流群</b>（至 1月2日有效，失效请加作者微信）</sub>
     </td>
   </tr>
 </table>

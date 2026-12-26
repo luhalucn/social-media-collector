@@ -512,6 +512,47 @@ details.faq .faq-body {
   cursor: zoom-in;
   flex-shrink: 0;
 }
+.qr-trio {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 14px;
+}
+.qr-mini {
+  background: rgba(11, 15, 25, 0.55);
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  padding: 8px;
+  text-align: center;
+  transition: border-color 0.16s ease;
+}
+.qr-mini:hover { border-color: var(--accent-border); }
+.qr-mini img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  background: #fff;
+  border-radius: 7px;
+  padding: 3px;
+  cursor: zoom-in;
+}
+.qr-mini span {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+.qr-mini small {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+.qr-note {
+  margin-top: 8px !important;
+  font-size: 0.76rem !important;
+  color: var(--text-muted);
+}
 
 /* Video GIF cards (vertical 9:16) */
 .gif-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
