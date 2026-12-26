@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>全域数据采集与AI创作神器 · 星辰数科｜Chrome / Edge 效率扩展</title>
+  <meta name="description" content="把 17 大国内外社媒、跨境电商与创作者平台装进 Chrome / Edge 原生侧边栏：一键数据采集、AI 智能评论回复、4 大平台自动发图文与视频、本地 BI 大屏与 MCP 桥接。" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="全域数据采集与AI创作神器 · 星辰数科" />
+  <meta property="og:description" content="Chrome / Edge MV3 一站式 AI 自动化与全域数据效率扩展，17 大平台微内核架构，本地存储优先，三端高速下载。" />
+  <meta property="og:image" content="images/showcase_api_hub.png" />
+  <link rel="icon" href="images/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-theme="sky">
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <img src="images/logo.png" alt="Logo" class="brand-logo" />
+        <span>全域数据采集与AI创作神器</span>
+        <span class="brand-sub">· 星辰数科</span>
+      </a>
+      <button type="button" class="mobile-toggle" aria-label="菜单">☰</button>
+      <nav class="nav-links">
+        <a href="#features">核心功能</a>
+        <a href="#platforms">17 大平台</a>
+        <a href="#screenshots">界面演示</a>
+        <a href="#compare">对比</a>
+        <a href="#faq">常见问题</a>
+        <a href="#download" class="nav-pill">下载 v1.2.2</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container">
+        <div class="eyebrow">v1.2.2 · Chrome / Edge MV3 · 17 大核心平台</div>
+        <h1>把 17 大社媒、跨境与创作平台<br /><span class="grad">装进浏览器原生侧边栏</span></h1>
+        <p class="hero-lead">
+          基于 <strong>WXT + Vue 3 + TypeScript</strong> 构建的一站式效率扩展。无需部署复杂集群，即可在浏览器中完成
+          <strong>国内社媒电商采集、欧美跨境选品、AI 智能评论回复与 4 大平台自动发图文/视频</strong>，并原生支持
+          <strong>WebSocket / MCP</strong> 接入外部智能体。
+        </p>
+        <div class="cta-row">
+          <a href="#download" class="btn btn-primary">下载绿色 ZIP 包 (4.72 MB)</a>
+          <a href="https://github.com/luhalucn/social-media-collector" class="btn btn-secondary" target="_blank" rel="noopener">查看 GitHub 主仓</a>
+          <a href="https://luhalu.cn/doc/plugin-guide.html" class="btn btn-secondary" target="_blank" rel="noopener">完整图文教程</a>
+        </div>
+        <div class="trust-pills">
+          <span>本地 IndexedDB 存储</span>
+          <span>无损覆盖升级</span>
+          <span>PAC 分流代理防封</span>
+          <span>多标签页任务隔离</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Features 3x2 -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head">
+          <h2>核心功能</h2>
+          <p>采集、获客、创作、分析与外部 AI 协同五大闭环，全部凝聚在一个轻量的原生侧边栏里。</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>🇨🇳 国内社媒与电商采集</h3>
+            <p>支持<strong>抖音、哔哩哔哩、小红书、淘宝/天猫、京东</strong>关键词、主页与单品批量提取，内置楼中楼评论展开、无水印直链与历史已采免点击跳过。</p>
+          </article>
+          <article class="card">
+            <h3>🌍 欧美跨境出海选品</h3>
+            <p>覆盖 <strong>TikTok、Amazon、eMAG、Cdiscount、ManoMano、BOL、Fyndiq</strong>。Amazon 自动提取 <span class="code-inline">/sp?seller=ID</span> 真实商家档案与 31 列报表。</p>
+          </article>
+          <article class="card">
+            <h3>✍️ 4 大平台 AI 自动发布</h3>
+            <p>内置<strong>抖音 / 小红书 / 微信视频号 / CSDN</strong> 创作者助手：自动成文、Canvas 1080×1440 大字报排版、Shadow DOM 跨 Realm 视频上传与一键发布。</p>
+          </article>
+          <article class="card">
+            <h3>🤖 智能回复与工作流</h3>
+            <p>默认推荐<strong>智谱 GLM-4-Flash</strong>，兼容 OpenAI 与本地中枢。内置可视化小智能体工作流，跨行业动态裁决意向，支持方案导入导出（自动脱敏 Key）。</p>
+          </article>
+          <article class="card">
+            <h3>🛡️ 分流代理与防风控</h3>
+            <p>支持 <strong>PAC 按平台独立 HTTP 代理</strong>，跨境走代理、国内保持直连；真实 Chrome <span class="code-inline">tabId</span> 主从归属隔离，遇验证码自动暂停提醒并无缝续采。</p>
+          </article>
+          <article class="card">
+            <h3>📊 BI 大屏与 MCP 桥接</h3>
+            <p>本地 IndexedDB 海量存储 + ECharts 词云统计大屏，一键流式导出 Excel / CSV；通过 <strong>WebSocket + Webhook + MCP</strong> 联动「插件中枢软件」。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Platforms Tabs -->
+    <section class="section" id="platforms">
+      <div class="container" data-tab-group="platforms">
+        <div class="section-head">
+          <h2>17 大核心平台能力矩阵</h2>
+          <p>每个平台均为独立微内核模块，按当前浏览域名自动切换专属侧边栏控制台。</p>
+        </div>
+        <div class="tabs">
+          <button type="button" class="tab-btn active" data-tab="cn">国内社媒电商 (5)</button>
+          <button type="button" class="tab-btn" data-tab="global">欧美跨境出海 (7)</button>
+          <button type="button" class="tab-btn" data-tab="creator">AI 创作者发布 (4)</button>
+          <button type="button" class="tab-btn" data-tab="ai">AI 对话捕获 (1)</button>
+        </div>
+        <div class="tab-panel active" data-panel="cn">
+          <div class="grid-3">
+            <article class="card"><h3>抖音</h3><p>搜索/主页/评论采集、无水印直链、Draft.js 安全防崩 AI 评论回复与自动主评。</p></article>
+            <article class="card"><h3>小红书</h3><p>大概/详细双引擎、支持末尾起始序号续采、点击前历史去重降低 <span class="code-inline">300013</span> 风控。</p></article>
+            <article class="card"><h3>哔哩哔哩 (B站)</h3><p>搜索翻页、UP 主空间、跨子域状态镜像同步与 Shadow DOM 楼中楼展开。</p></article>
+            <article class="card"><h3>淘宝 / 天猫</h3><p>商品、店铺与评价多维度采集，自动清洗链接与导出标准报表。</p></article>
+            <article class="card"><h3>京东</h3><p>列表翻页与详情规格采集，结合本地 BI 统计价格与评价分布。</p></article>
+          </div>
+        </div>
+        <div class="tab-panel" data-panel="global">
+          <div class="grid-3">
+            <article class="card"><h3>TikTok 国际版</h3><p>视频/主页/图文/评论采集、兼容 <span class="code-inline">statsV2</span>、多语言导出与 AI 自动回复。</p></article>
+            <article class="card"><h3>Amazon 亚马逊</h3><p>真实商家主页 <span class="code-inline">/sp?seller=ID</span> 提取，补齐公司档案/评价并导出 31 列报表。</p></article>
+            <article class="card"><h3>eMAG</h3><p>多国站点翻页采集、页数上限保护与防越界跳转、详情规格分析。</p></article>
+            <article class="card"><h3>Cdiscount</h3><p>商品列表与详情采集、多币种清洗与类目图表分析。</p></article>
+            <article class="card"><h3>ManoMano</h3><p>欧陆家居建材垂直站商品信息提取与对比筛选。</p></article>
+            <article class="card"><h3>BOL &amp; Fyndiq</h3><p>荷比与北欧主流出海站点商品、价格与商家信息快捷导出。</p></article>
+          </div>
+        </div>
+        <div class="tab-panel" data-panel="creator">
+          <div class="grid-2">
+            <article class="card"><h3>抖音创作者中心</h3><p>Canvas 前端 0 成本渲染 <strong>1080×1440</strong> 超清大字报与深度长文双模式，自动匹配爆款 BGM 与实时热点词。</p></article>
+            <article class="card"><h3>小红书创作者平台</h3><p>AI 图文笔记规划、卡片独立录入排版与全自动发布流程，内置文件弹窗防御罩。</p></article>
+            <article class="card"><h3>微信视频号创作助手</h3><p>本地成片自动上传、Wujie Shadow DOM 跨 Realm 注入与短标题合规校验（6~16 字）。</p></article>
+            <article class="card"><h3>CSDN 创作者助手</h3><p>Markdown 拟人注入（Monaco / Textarea 双级降级）、元数据自动填充与发布。</p></article>
+          </div>
+        </div>
+        <div class="tab-panel" data-panel="ai">
+          <div class="card">
+            <h3>Google Gemini（<span class="code-inline">gemini.google.com</span>）</h3>
+            <p>直接操控网页端发送消息，实时监测停止按钮消失与内容稳定完成态，自动捕获完整回复并支持联动本地中枢批量调度，严格遵循 Trusted Types CSP 安全规范。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showcase Screenshots -->
+    <section class="section" id="screenshots">
+      <div class="container">
+        <div class="section-head">
+          <h2>界面演示</h2>
+          <p>全部为插件真实运行界面截图，点击任意图片可放大查看细节。</p>
+        </div>
+        <div class="shot-grid">
+          <figure class="shot-card">
+            <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>账号与会员中心</span><span class="zoom-hint">点击放大</span></div>
+            <button type="button" class="shot-trigger" data-lightbox data-caption="账号中心、新手引导与双端会员矩阵">
+              <img src="images/showcase_popup_center.png" alt="账号与会员中心" loading="lazy" />
+            </button>
+            <figcaption class="shot-caption">账号中心、新手引导与双端会员矩阵</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>AI 大模型中枢配置</span><span class="zoom-hint">点击放大</span></div>
+            <button type="button" class="shot-trigger" data-lightbox data-caption="全域 AI 大模型中枢（智谱 / OpenAI / 本地中枢）">
+              <img src="images/showcase_ai_settings.png" alt="AI 大模型配置" loading="lazy" />
+            </button>
+            <figcaption class="shot-caption">全域 AI 大模型中枢（智谱 / OpenAI / 本地中枢）</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>PAC 分流代理设置</span><span class="zoom-hint">点击放大</span></div>
+            <button type="button" class="shot-trigger" data-lightbox data-caption="PAC 按平台分流 HTTP / HTTPS 代理配置">
+              <img src="images/showcase_proxy_settings.png" alt="按平台分流代理" loading="lazy" />
+            </button>
+            <figcaption class="shot-caption">PAC 按平台分流 HTTP / HTTPS 代理配置</figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>Webhook 与 MCP 中枢</span><span class="zoom-hint">点击放大</span></div>
+            <button type="button" class="shot-trigger" data-lightbox data-caption="全域 Webhook 推送、浏览器 API 与 MCP / Skill 中枢">
+              <img src="images/showcase_api_hub.png" alt="API 与 MCP 中枢" loading="lazy" />
+            </button>
+            <figcaption class="shot-caption">全域 Webhook 推送、浏览器 API 与 MCP / Skill 中枢</figcaption>
+          </figure>
+          <figure class="shot-card full">
+            <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>功能全景脑图</span><span class="zoom-hint">点击放大</span></div>
+            <button type="button" class="shot-trigger" data-lightbox data-caption="全域数据采集与AI创作神器功能全景图">
+              <img src="images/feature_mindmap.svg" alt="功能全景图" loading="lazy" />
+            </button>
+            <figcaption class="shot-caption">微内核架构 · 17 大平台功能全景图</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section class="section" id="compare">
+      <div class="container">
+        <div class="section-head">
+          <h2>为什么选择浏览器原生插件方案？</h2>
+          <p>对比传统脚本与重型客户端，更贴近日常真实浏览器环境。</p>
+        </div>
+        <div class="table-wrap">
+          <table class="compare">
+            <thead>
+              <tr>
+                <th>对比维度</th>
+                <th>全域数据采集与AI创作神器</th>
+                <th>传统单点脚本 / 爬虫</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>部署难度</td><td class="yes">✓ 解压即用，零环境配置</td><td>需安装 Python / 驱动 / 依赖包</td></tr>
+              <tr><td>登录态与风控</td><td class="yes">✓ 复用真实浏览器会话 + 验证码无缝续采</td><td>易失效，需频繁抓 Cookie 排错</td></tr>
+              <tr><td>跨平台覆盖</td><td class="yes">✓ 17 大平台统一侧边栏控制台</td><td>每个站点单独找工具、格式不统一</td></tr>
+              <tr><td>AI 回复与发布</td><td class="yes">✓ 内置工作流 + 4 大平台自动发布</td><td>通常仅采集，不闭环运营动作</td></tr>
+              <tr><td>升级与数据安全</td><td class="yes">✓ 本地存储优先，ZIP 覆盖升级数据全留</td><td>易覆盖丢失历史数据</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3-Step Install -->
+    <section class="section" id="install">
+      <div class="container">
+        <div class="section-head">
+          <h2>3 步快速安装与无损升级</h2>
+          <p>支持 Google Chrome、Microsoft Edge 及所有 Chromium 内核浏览器。</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3><span class="step-num">1</span>下载解压 ZIP</h3>
+            <p>从下方任一 Releases 通道下载 <span class="code-inline">chrome-mv3.zip</span>，解压到一个<strong>长期固定目录</strong>（如 <span class="code-inline">D:\Tools\chrome-mv3</span>）。</p>
+          </article>
+          <article class="card">
+            <h3><span class="step-num">2</span>开启开发者模式</h3>
+            <p>打开 <span class="code-inline">chrome://extensions/</span>（Edge 为 <span class="code-inline">edge://extensions/</span>），开启右上角「开发者模式」开关。</p>
+          </article>
+          <article class="card">
+            <h3><span class="step-num">3</span>加载并固定图标</h3>
+            <p>点击「加载已解压的扩展程序」选中 <span class="code-inline">chrome-mv3</span> 文件夹；升级时直接覆盖解压并点刷新，<strong>数据全量保留</strong>。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>常见问题（FAQ）</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq" open>
+            <summary>为什么推荐下载 ZIP 解压安装，而不是直接拖入 CRX？</summary>
+            <div class="faq-body">ZIP 解压目录加载在 Chrome / Edge 中稳定性最高，不会因商店策略误禁用，且后续覆盖升级能 100% 保留本地 IndexedDB 数据、工作流方案与登录状态。</div>
+          </details>
+          <details class="faq">
+            <summary>采集的数据会上传到外部服务器吗？</summary>
+            <div class="faq-body">不会。所有采集到的业务数据均保存在你本机浏览器的 IndexedDB 数据库中，支持离线浏览、BI 词云统计与一键导出 Excel / CSV。</div>
+          </details>
+          <details class="faq">
+            <summary>多开几个标签页会互相抢任务或误停吗？</summary>
+            <div class="faq-body">不会。所有跨页批量任务均绑定真实 Chrome <code>tabId</code> 归属令牌，即使右键复制标签页也能严格隔离，关闭副标签绝不会误停主标签任务。</div>
+          </details>
+          <details class="faq">
+            <summary>国内网络下载哪一个通道最快？</summary>
+            <div class="faq-body">国内用户首选 <strong>GitCode Releases</strong>（免登录直连高速下载）；海外或跨境网络首选 <strong>GitHub Releases</strong>；Gitee 作为备用说明镜像。</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download & Contact -->
+    <section class="section" id="download">
+      <div class="container">
+        <div class="section-head">
+          <h2>下载与技术交流</h2>
+          <p>三端 Releases 实时同步，安装包经 SHA-256 校验，不消耗个人服务器带宽。</p>
+        </div>
+        <div class="grid-2">
+          <article class="card">
+            <h3>📥 获取最新版本（v1.2.2）</h3>
+            <div class="dl-list">
+              <a class="dl-item" href="https://gitcode.com/luhalucn/social-media-collector/releases" target="_blank" rel="noopener">
+                <span><strong>GitCode Releases</strong><small>CSDN / AtomGit · 国内直连高速</small></span>
+                <span class="dl-badge">国内推荐</span>
+              </a>
+              <a class="dl-item" href="https://github.com/luhalucn/social-media-collector/releases/latest" target="_blank" rel="noopener">
+                <span><strong>GitHub Releases</strong><small>chrome-mv3.zip · 4.72 MB</small></span>
+                <span class="dl-badge global">全球直连</span>
+              </a>
+              <a class="dl-item" href="https://gitee.com/luhalucn/social-media-collector/releases" target="_blank" rel="noopener">
+                <span><strong>Gitee Releases</strong><small>码云镜像 · 附高速直链</small></span>
+                <span class="dl-badge global">备用镜像</span>
+              </a>
+            </div>
+            <div class="checksum-row">
+              <code title="65253D90FBAA48D0E377E5D3EAC58A241EF3C76F5B2153AF40763AC922AC4028">SHA-256: 65253D90FBAA48D0E377E5D3EAC58A241EF3C76F5B2153AF40763AC922AC4028</code>
+              <button type="button" class="copy-btn" data-copy="65253D90FBAA48D0E377E5D3EAC58A241EF3C76F5B2153AF40763AC922AC4028" data-toast="已复制 SHA-256 校验值">复制</button>
+            </div>
+          </article>
+          <article class="card">
+            <h3>🤝 联系作者与生态矩阵</h3>
+            <div class="contact-grid">
+              <img src="images/wechat_contact_qr.jpg" alt="微信联系二维码" class="qr-thumb" data-lightbox data-caption="微信扫码：使用答疑 / AI 程序定制 / 脚本开发" />
+              <div>
+                <p>扫码添加微信，获取安装包答疑、问题反馈，或咨询 <strong>AI 程序定制 / 数据采集脚本 / 工作流集成</strong>。</p>
+                <ul>
+                  <li><a href="https://luhalu.cn/doc/intro-plugin.html" target="_blank" rel="noopener">官网详细介绍页</a> · <a href="https://luhalu.cn/doc/plugin-guide.html" target="_blank" rel="noopener">图文教程</a></li>
+                  <li><a href="https://luhalucn.github.io/amazon-seller-scraper/" target="_blank" rel="noopener">亚马逊商家详细信息采集软件</a></li>
+                  <li><a href="https://luhalu.cn/doc/ai-video.html" target="_blank" rel="noopener">插件中枢 · AI 与视频生成工作台</a></li>
+                </ul>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>© 2026 星辰数科（<a href="https://luhalu.cn" target="_blank" rel="noopener">luhalu.cn</a>） · 仅作软件发布与使用文档展示</div>
+      <div class="footer-links">
+        <a href="https://github.com/luhalucn/social-media-collector" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://gitcode.com/luhalucn/social-media-collector" target="_blank" rel="noopener">GitCode</a>
+        <a href="https://gitee.com/luhalucn/social-media-collector" target="_blank" rel="noopener">Gitee</a>
+        <a href="https://luhalu.cn/doc/products.html" target="_blank" rel="noopener">全部产品</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="关闭">×</button>
+    <img id="lightbox-img" src="" alt="" />
+    <div class="lightbox-cap" id="lightbox-cap"></div>
+  </div>
+  <div class="toast" id="toast"></div>
+  <script src="app.js"></script>
+</body>
+</html>
