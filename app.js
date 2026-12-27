@@ -15,9 +15,15 @@
   const toggleBtn = document.querySelector('.mobile-toggle');
   const navLinks = document.querySelector('.nav-links');
   if (toggleBtn && navLinks) {
-    toggleBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+    toggleBtn.addEventListener('click', () => {
+      const isOpen = navLinks.classList.toggle('open');
+      toggleBtn.setAttribute('aria-expanded', String(isOpen));
+    });
     navLinks.querySelectorAll('a').forEach((a) => {
-      a.addEventListener('click', () => navLinks.classList.remove('open'));
+      a.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        toggleBtn.setAttribute('aria-expanded', 'false');
+      });
     });
   }
 
@@ -34,7 +40,7 @@
     });
   });
 
-  // Copy buttons (SHA-256 checksum / CLI commands / JSON config)
+  // Copy buttons (SHA-256 checksum / QQ group / CLI commands)
   document.querySelectorAll('[data-copy]').forEach((btn) => {
     btn.addEventListener('click', async () => {
       const value = btn.getAttribute('data-copy') || '';
@@ -99,4 +105,48 @@
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closeLightbox();
   });
+
+  // Back-to-top button & lightweight scrollspy
+  const backTopBtn = document.getElementById('back-top');
+  const sectionAnchors = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'))
+    .map((link) => {
+      const id = link.getAttribute('href').slice(1);
+      const section = id ? document.getElementById(id) : null;
+      return section ? { link, section } : null;
+    })
+    .filter(Boolean);
+
+  function onScroll() {
+    const y = window.scrollY || document.documentElement.scrollTop;
+    if (backTopBtn) backTopBtn.classList.toggle('show', y > 520);
+    let current = null;
+    for (const item of sectionAnchors) {
+      if (item.section.getBoundingClientRect().top <= 120) current = item;
+    }
+    sectionAnchors.forEach((item) => item.link.classList.toggle('active', item === current));
+  }
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+
+  if (backTopBtn) {
+    backTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+  }
+
+  // Silently hydrate GitHub Star count (fails gracefully without console noise)
+  const starPill = document.getElementById('gh-star-pill');
+  if (starPill && typeof fetch === 'function') {
+    const match = (starPill.getAttribute('href') || '').match(/github\.com\/([^/]+\/[^/?#]+)/);
+    if (match) {
+      fetch(`https://api.github.com/repos/${match[1]}`, { headers: { Accept: 'application/vnd.github+json' } })
+        .then((res) => (res.ok ? res.json() : null))
+        .then((data) => {
+          if (data && typeof data.stargazers_count === 'number' && data.stargazers_count > 0) {
+            starPill.textContent = `★ Star ${data.stargazers_count}`;
+          }
+        })
+        .catch(() => {});
+    }
+  }
 })();

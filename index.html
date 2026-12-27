@@ -3,32 +3,74 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>全域数据采集与AI创作神器 · 星辰数科｜Chrome / Edge 效率扩展</title>
-  <meta name="description" content="把 17 大国内外社媒、跨境电商与创作者平台装进 Chrome / Edge 原生侧边栏：一键数据采集、AI 智能评论回复、4 大平台自动发图文与视频、本地 BI 大屏与 MCP 桥接。" />
+  <title>全域数据采集与AI创作神器 · 星辰数科｜Chrome / Edge 17大平台效率扩展</title>
+  <meta name="description" content="把抖音、小红书、B站、TikTok、亚马逊等 17 大社媒与跨境电商平台装进 Chrome / Edge 原生侧边栏：批量数据采集（最高 61 列导出）、AI 智能评论回复、4 大平台自动发图文视频、本地 BI 大屏与 MCP 桥接。" />
+  <meta name="keywords" content="浏览器采集插件,抖音数据采集,小红书采集,TikTok采集,亚马逊卖家采集,AI自动回复评论,自动发布图文视频,Chrome扩展,Edge插件,星辰数科,social-media-collector" />
+  <meta name="author" content="星辰数科 (luhalucn)" />
+  <meta name="robots" content="index,follow" />
+  <meta name="theme-color" content="#0b0f19" />
+  <link rel="canonical" href="https://luhalucn.github.io/social-media-collector/" />
+
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="星辰数科" />
+  <meta property="og:locale" content="zh_CN" />
+  <meta property="og:url" content="https://luhalucn.github.io/social-media-collector/" />
   <meta property="og:title" content="全域数据采集与AI创作神器 · 星辰数科" />
-  <meta property="og:description" content="Chrome / Edge MV3 一站式 AI 自动化与全域数据效率扩展，17 大平台微内核架构，本地存储优先，三端高速下载。" />
-  <meta property="og:image" content="images/showcase_api_hub.png" />
+  <meta property="og:description" content="Chrome / Edge MV3 一站式 AI 自动化与全域数据效率扩展：17 大平台微内核架构、46–61 列真实报表导出、本地存储优先、三端高速下载。" />
+  <meta property="og:image" content="https://luhalucn.github.io/social-media-collector/images/showcase_sidepanel.png" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="全域数据采集与AI创作神器 · 星辰数科" />
+  <meta name="twitter:description" content="17 大社媒与跨境平台装进 Chrome / Edge 侧边栏：批量采集、AI 回复、自动发图文视频、本地 BI 与 MCP 桥接。" />
+  <meta name="twitter:image" content="https://luhalucn.github.io/social-media-collector/images/showcase_sidepanel.png" />
+
   <link rel="icon" href="images/logo.png" />
   <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "全域数据采集与AI创作神器",
+    "alternateName": "social-media-collector",
+    "applicationCategory": "BrowserApplication",
+    "operatingSystem": "Windows, macOS (Chrome 114+ / Edge 114+)",
+    "softwareVersion": "1.2.2",
+    "url": "https://luhalucn.github.io/social-media-collector/",
+    "downloadUrl": "https://gitcode.com/luhalucn/social-media-collector/releases",
+    "image": "https://luhalucn.github.io/social-media-collector/images/showcase_sidepanel.png",
+    "description": "面向 Chrome / Edge 的 17 大平台数据采集、AI 智能评论回复、4 大平台自动发布与本地 BI 分析扩展。",
+    "author": {
+      "@type": "Organization",
+      "name": "星辰数科",
+      "url": "https://luhalu.cn"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "CNY",
+      "description": "提供免费试用时长与开源提示词/表头样例"
+    }
+  }
+  </script>
 </head>
 <body data-theme="sky">
   <header class="site-header" id="top">
     <div class="container header-inner">
       <a href="#top" class="brand">
-        <img src="images/logo.png" alt="Logo" class="brand-logo" />
+        <img src="images/logo.png" alt="星辰数科 Logo" class="brand-logo" width="512" height="512" />
         <span>全域数据采集与AI创作神器</span>
         <span class="brand-sub">· 星辰数科</span>
       </a>
-      <button type="button" class="mobile-toggle" aria-label="菜单">☰</button>
-      <nav class="nav-links">
+      <button type="button" class="mobile-toggle" aria-label="展开菜单" aria-expanded="false">☰</button>
+      <nav class="nav-links" aria-label="主导航">
         <a href="#features">核心功能</a>
         <a href="#platforms">17 大平台</a>
         <a href="#videos">视频演示</a>
         <a href="#screenshots">界面演示</a>
-        <a href="#compare">对比</a>
+        <a href="#use-cases">场景与定制</a>
         <a href="#faq">常见问题</a>
-        <a href="https://github.com/luhalucn/social-media-collector" class="star-pill" target="_blank" rel="noopener">★ Star</a>
+        <a href="https://github.com/luhalucn/social-media-collector" class="star-pill" id="gh-star-pill" target="_blank" rel="noopener">★ Star</a>
         <a href="#download" class="nav-pill">下载 v1.2.2</a>
       </nav>
     </div>
@@ -47,15 +89,48 @@
         </p>
         <div class="cta-row">
           <a href="#download" class="btn btn-primary">下载绿色 ZIP 包 (4.72 MB)</a>
-          <a href="#videos" class="btn btn-secondary">▶ B 站视频演示</a>
-          <a href="https://github.com/luhalucn/social-media-collector" class="btn btn-secondary" target="_blank" rel="noopener">查看 GitHub 主仓</a>
+          <a href="#open-templates" class="btn btn-secondary">📊 免费下载 Excel 表头样例</a>
+          <a href="#videos" class="btn btn-secondary">▶ 观看实操视频</a>
         </div>
         <div class="trust-pills">
           <span>本地 IndexedDB 存储</span>
           <span>无损覆盖升级</span>
           <span>PAC 分流代理防封</span>
           <span>多标签页任务隔离</span>
+          <span>扫码即领试用时长</span>
         </div>
+
+        <!-- Stats Bar -->
+        <div class="stats-bar" aria-label="关键指标">
+          <div class="stat-item">
+            <strong>17 大</strong>
+            <span>主流平台统一控制台</span>
+          </div>
+          <div class="stat-item">
+            <strong>46–61 列</strong>
+            <span>抖音/小红书/TikTok/亚马逊</span>
+          </div>
+          <div class="stat-item">
+            <strong>4.72 MB</strong>
+            <span>绿色 ZIP 包 · 覆盖无损升级</span>
+          </div>
+          <div class="stat-item">
+            <strong>100% 本地</strong>
+            <span>IndexedDB 私有存储不上传</span>
+          </div>
+        </div>
+
+        <!-- Above-the-fold Hero Preview Window -->
+        <figure class="hero-preview">
+          <div class="shot-bar">
+            <span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span>
+            <span>真实运行界面 · Chrome 原生侧边栏与悬浮球双态控制台</span>
+            <span class="zoom-hint">点击放大</span>
+          </div>
+          <button type="button" class="shot-trigger" data-lightbox data-caption="目标网页右侧悬浮球与 Chrome 原生侧边栏双态控制台实时联动">
+            <img src="images/showcase_sidepanel.png" alt="Chrome 原生侧边栏与悬浮球控制台真实运行截图" width="1280" height="720" decoding="async" />
+          </button>
+        </figure>
       </div>
     </section>
 
@@ -73,7 +148,7 @@
           </article>
           <article class="card">
             <h3>🌍 欧美跨境出海选品</h3>
-            <p>覆盖 <strong>TikTok、Amazon、eMAG、Cdiscount、ManoMano、BOL、Fyndiq</strong>。Amazon 自动提取 <span class="code-inline">/sp?seller=ID</span> 真实商家档案与 31 列报表。</p>
+            <p>覆盖 <strong>TikTok、Amazon、eMAG、Cdiscount、ManoMano、BOL、Fyndiq</strong>。Amazon 自动提取 <span class="code-inline">/sp?seller=ID</span> 真实商家档案与 <strong>46 列报表</strong>。</p>
           </article>
           <article class="card">
             <h3>✍️ 4 大平台 AI 自动发布</h3>
@@ -120,7 +195,7 @@
         <div class="tab-panel" data-panel="global">
           <div class="grid-3">
             <article class="card"><h3>TikTok 国际版</h3><p>视频/主页/图文/评论采集、兼容 <span class="code-inline">statsV2</span>、多语言导出与 AI 自动回复。</p></article>
-            <article class="card"><h3>Amazon 亚马逊</h3><p>真实商家主页 <span class="code-inline">/sp?seller=ID</span> 提取，补齐公司档案/评价并导出 31 列报表。</p></article>
+            <article class="card"><h3>Amazon 亚马逊</h3><p>真实商家主页 <span class="code-inline">/sp?seller=ID</span> 提取，补齐公司档案/评价并导出 <strong>46 列产品报表</strong>。</p></article>
             <article class="card"><h3>eMAG</h3><p>多国站点翻页采集、页数上限保护与防越界跳转、详情规格分析。</p></article>
             <article class="card"><h3>Cdiscount</h3><p>商品列表与详情采集、多币种清洗与类目图表分析。</p></article>
             <article class="card"><h3>ManoMano</h3><p>欧陆家居建材垂直站商品信息提取与对比筛选。</p></article>
@@ -149,16 +224,9 @@
       <div class="container">
         <div class="section-head">
           <h2>视频演示与保姆级教程</h2>
-          <p>快速了解 17+ 平台批量采集与 AI 自动发布全貌，以及抖音采集 + AI 评论获客实操攻略。</p>
+          <p>眼见为实：快速了解 17+ 平台批量采集与 AI 自动发布全貌，以及抖音采集 + AI 评论获客实操。</p>
         </div>
         <div class="shot-grid">
-          <figure class="shot-card full">
-            <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>Chrome 原生侧边栏与悬浮球双态控制台</span><span class="zoom-hint">点击放大</span></div>
-            <button type="button" class="shot-trigger" data-lightbox data-caption="目标网页右侧悬浮球与 Chrome 原生侧边栏双态控制台实时联动">
-              <img src="images/showcase_sidepanel.png" alt="Chrome 原生侧边栏与悬浮球控制台" loading="lazy" />
-            </button>
-            <figcaption class="shot-caption">目标网页右侧悬浮球与 Chrome 原生侧边栏实时联动，采集、AI 回复与自动发布一屏操作</figcaption>
-          </figure>
           <figure class="shot-card">
             <div class="shot-bar">
               <span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span>
@@ -202,59 +270,112 @@
             </figcaption>
           </figure>
         </div>
+        <p class="section-tip">若当前网络或浏览器插件拦截了内嵌播放器，请直接点击视频卡片右下角「B 站观看 ↗」。</p>
       </div>
     </section>
 
-    <!-- Showcase Screenshots -->
+    <!-- Showcase Screenshots (no duplicate sidepanel image) -->
     <section class="section" id="screenshots">
       <div class="container">
         <div class="section-head">
-          <h2>界面演示</h2>
+          <h2>核心配置与全景界面</h2>
           <p>全部为插件真实运行界面截图，点击任意图片可放大查看细节。</p>
         </div>
         <div class="shot-grid">
-          <figure class="shot-card full">
-            <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>Chrome 原生侧边栏与悬浮球双态控制台</span><span class="zoom-hint">点击放大</span></div>
-            <button type="button" class="shot-trigger" data-lightbox data-caption="目标网页右侧悬浮球与 Chrome 原生侧边栏双态控制台实时联动">
-              <img src="images/showcase_sidepanel.png" alt="Chrome 原生侧边栏与悬浮球控制台" loading="lazy" />
-            </button>
-            <figcaption class="shot-caption">目标网页右侧悬浮球与 Chrome 原生侧边栏实时联动，采集、AI 回复与自动发布一屏操作</figcaption>
-          </figure>
           <figure class="shot-card">
             <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>账号与会员中心</span><span class="zoom-hint">点击放大</span></div>
             <button type="button" class="shot-trigger" data-lightbox data-caption="账号中心、新手引导与双端会员矩阵">
-              <img src="images/showcase_popup_center.png" alt="账号与会员中心" loading="lazy" />
+              <img src="images/showcase_popup_center.png" alt="账号与会员中心界面截图" width="1120" height="860" loading="lazy" decoding="async" />
             </button>
             <figcaption class="shot-caption">账号中心、新手引导与双端会员矩阵</figcaption>
           </figure>
           <figure class="shot-card">
             <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>AI 大模型中枢配置</span><span class="zoom-hint">点击放大</span></div>
             <button type="button" class="shot-trigger" data-lightbox data-caption="全域 AI 大模型中枢（智谱 / OpenAI / 本地中枢）">
-              <img src="images/showcase_ai_settings.png" alt="AI 大模型配置" loading="lazy" />
+              <img src="images/showcase_ai_settings.png" alt="AI 大模型中枢配置界面截图" width="1280" height="820" loading="lazy" decoding="async" />
             </button>
             <figcaption class="shot-caption">全域 AI 大模型中枢（智谱 / OpenAI / 本地中枢）</figcaption>
           </figure>
           <figure class="shot-card">
             <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>PAC 分流代理设置</span><span class="zoom-hint">点击放大</span></div>
             <button type="button" class="shot-trigger" data-lightbox data-caption="PAC 按平台分流 HTTP / HTTPS 代理配置">
-              <img src="images/showcase_proxy_settings.png" alt="按平台分流代理" loading="lazy" />
+              <img src="images/showcase_proxy_settings.png" alt="PAC 分流代理设置界面截图" width="1280" height="820" loading="lazy" decoding="async" />
             </button>
             <figcaption class="shot-caption">PAC 按平台分流 HTTP / HTTPS 代理配置</figcaption>
           </figure>
           <figure class="shot-card">
             <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>Webhook 与 MCP 中枢</span><span class="zoom-hint">点击放大</span></div>
             <button type="button" class="shot-trigger" data-lightbox data-caption="全域 Webhook 推送、浏览器 API 与 MCP / Skill 中枢">
-              <img src="images/showcase_api_hub.png" alt="API 与 MCP 中枢" loading="lazy" />
+              <img src="images/showcase_api_hub.png" alt="Webhook 与 MCP 中枢界面截图" width="1280" height="820" loading="lazy" decoding="async" />
             </button>
             <figcaption class="shot-caption">全域 Webhook 推送、浏览器 API 与 MCP / Skill 中枢</figcaption>
           </figure>
           <figure class="shot-card full">
             <div class="shot-bar"><span class="win-dots"><i class="r"></i><i class="y"></i><i class="g"></i></span><span>功能全景脑图</span><span class="zoom-hint">点击放大</span></div>
             <button type="button" class="shot-trigger" data-lightbox data-caption="全域数据采集与AI创作神器功能全景图">
-              <img src="images/feature_mindmap.svg" alt="功能全景图" loading="lazy" />
+              <img src="images/feature_mindmap.svg" alt="全域数据采集与AI创作神器功能全景图" loading="lazy" decoding="async" />
             </button>
             <figcaption class="shot-caption">微内核架构 · 17 大平台功能全景图</figcaption>
           </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free Open Templates (Star Magnet) -->
+    <section class="section" id="open-templates">
+      <div class="container">
+        <div class="section-head">
+          <h2>免费开源资料与真实样例</h2>
+          <p>安装前先看真实导出字段与 AI 提示词模板，所见即所得，欢迎点 Star 收藏备用。</p>
+        </div>
+        <div class="goodie-card" style="margin-bottom: 16px;">
+          <div>
+            <h3>📊 真实导出表头样例：抖音 54 列 · 小红书 61 列 · TikTok 52 列 · Amazon 46 列</h3>
+            <p>全部表头均直接提取自插件真实导出模块（含无水印直链、赞藏比、客观画质 VMAF/PSNR、商标风险 ®/™ 与 Seller ID），提供 5-Sheet 美化 Excel 结构样例供安装前评估。</p>
+          </div>
+          <div class="goodie-actions">
+            <a href="https://github.com/luhalucn/social-media-collector/blob/main/sample-data/README.md" class="btn btn-secondary btn-sm" target="_blank" rel="noopener">查看字段清单 ↗</a>
+            <a href="https://github.com/luhalucn/social-media-collector/raw/main/sample-data/plugin_export_schema_showcase.xlsx" class="btn btn-primary btn-sm" target="_blank" rel="noopener">下载 Excel 样例</a>
+          </div>
+        </div>
+        <div class="goodie-card">
+          <div>
+            <h3>🎁 免费开源资源：5 大行业 AI 评论区智能回复 Prompt 模板集</h3>
+            <p>内置「4 步意图判别 + 去 AI 化口语短句」双阶段提示词架构，覆盖软件定制、跨境电商、餐饮门店、法律财税与美妆护肤 5 大行业，可直接搭配 GLM-4-Flash / DeepSeek / GPT / Gemini 抄作业。</p>
+          </div>
+          <div class="goodie-actions">
+            <a href="https://github.com/luhalucn/social-media-collector/blob/main/open-templates/ai-reply-prompts.md" class="btn btn-secondary btn-sm" target="_blank" rel="noopener">在线查看模板 ↗</a>
+            <a href="https://github.com/luhalucn/social-media-collector" class="btn btn-primary btn-sm" target="_blank" rel="noopener">★ Star 收藏备用</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Use Cases & Custom Development -->
+    <section class="section" id="use-cases">
+      <div class="container">
+        <div class="section-head">
+          <h2>典型适用场景与定制服务</h2>
+          <p>既提供开箱即用的标准化插件，也为有专属流程的团队提供一对一自动化定制。</p>
+        </div>
+        <div class="grid-4">
+          <article class="card">
+            <h3>🎯 社媒运营与获客</h3>
+            <p>批量筛选抖音 / 小红书 / B 站高意向评论与同行爆款，搭配 AI 工作流温和答疑，沉淀自然精准客资。</p>
+          </article>
+          <article class="card">
+            <h3>📦 跨境选品与调研</h3>
+            <p>一站式采集 TikTok / Amazon / 欧美 5 大垂直站点，导出 46–52 列报表并联动桌面端亚马逊深采。</p>
+          </article>
+          <article class="card">
+            <h3>⚡ 自媒体矩阵分发</h3>
+            <p>打通抖音、小红书、微信视频号、CSDN 自动排版与上传，结合本地 AI 中枢实现成片回传闭环。</p>
+          </article>
+          <article class="card card-accent">
+            <h3>🛠️ 专属定制开发</h3>
+            <p>需要特定网站采集、内部飞书/CRM 对接、私有化 AI 工作流或桌面端封装？联系作者评估方案与周期。</p>
+            <a href="#download" class="card-cta">扫码咨询作者 →</a>
+          </article>
         </div>
       </div>
     </section>
@@ -292,7 +413,7 @@
       <div class="container">
         <div class="section-head">
           <h2>3 步快速安装与无损升级</h2>
-          <p>支持 Google Chrome、Microsoft Edge 及所有 Chromium 内核浏览器。</p>
+          <p>支持 Google Chrome 114+、Microsoft Edge 114+ 及所有 Chromium 内核浏览器。</p>
         </div>
         <div class="grid-3">
           <article class="card">
@@ -331,35 +452,13 @@
             <div class="faq-body">不会。所有跨页批量任务均绑定真实 Chrome <code>tabId</code> 归属令牌，即使右键复制标签页也能严格隔离，关闭副标签绝不会误停主标签任务。</div>
           </details>
           <details class="faq">
+            <summary>支持哪些浏览器版本？有试用或定制服务吗？</summary>
+            <div class="faq-body">支持 Windows / macOS 上的 Chrome 114+、Edge 114+ 等 Chromium 内核浏览器；安装登录即可按需领取试用时长。若需针对特定平台或业务流做私有化定制，可直接扫码添加作者微信沟通。</div>
+          </details>
+          <details class="faq">
             <summary>国内网络下载哪一个通道最快？</summary>
             <div class="faq-body">国内用户首选 <strong>GitCode Releases</strong>（免登录直连高速下载）；海外或跨境网络首选 <strong>GitHub Releases</strong>；Gitee 作为备用说明镜像。</div>
           </details>
-        </div>
-      </div>
-    </section>
-
-    <!-- Free Open Templates (Star Magnet) -->
-    <section class="section" id="open-templates">
-      <div class="container">
-        <div class="goodie-card" style="margin-bottom: 16px;">
-          <div>
-            <h3>📊 真实导出表头样例：抖音 54 列 · 小红书 61 列 · TikTok 52 列 · Amazon 46 列</h3>
-            <p>全部表头均直接提取自插件真实导出模块（含无水印直链、赞藏比、客观画质 VMAF/PSNR、商标风险 ®/™ 与 Seller ID），提供 5-Sheet 美化 Excel 结构样例供安装前评估。</p>
-          </div>
-          <div class="goodie-actions">
-            <a href="https://github.com/luhalucn/social-media-collector/blob/main/sample-data/README.md" class="btn btn-secondary btn-sm" target="_blank" rel="noopener">查看字段清单 ↗</a>
-            <a href="https://github.com/luhalucn/social-media-collector/raw/main/sample-data/plugin_export_schema_showcase.xlsx" class="btn btn-primary btn-sm" target="_blank" rel="noopener">下载 Excel 样例</a>
-          </div>
-        </div>
-        <div class="goodie-card">
-          <div>
-            <h3>🎁 免费开源资源：5 大行业 AI 评论区智能回复 Prompt 模板集</h3>
-            <p>内置「4 步意图判别 + 去 AI 化口语短句」双阶段提示词架构，覆盖软件定制、跨境电商、餐饮门店、法律财税与美妆护肤 5 大行业，可直接搭配 GLM-4-Flash / DeepSeek / GPT / Gemini 抄作业。</p>
-          </div>
-          <div class="goodie-actions">
-            <a href="https://github.com/luhalucn/social-media-collector/blob/main/open-templates/ai-reply-prompts.md" class="btn btn-secondary btn-sm" target="_blank" rel="noopener">在线查看模板 ↗</a>
-            <a href="https://github.com/luhalucn/social-media-collector" class="btn btn-primary btn-sm" target="_blank" rel="noopener">★ Star 收藏备用</a>
-          </div>
         </div>
       </div>
     </section>
@@ -374,6 +473,7 @@
         <div class="grid-2">
           <article class="card">
             <h3>📥 获取最新版本（v1.2.2）</h3>
+            <p class="env-meta">Chrome 114+ / Edge 114+ · Windows / macOS · 更新于 2026-12</p>
             <div class="dl-list">
               <a class="dl-item" href="https://gitcode.com/luhalucn/social-media-collector/releases" target="_blank" rel="noopener">
                 <span><strong>GitCode Releases</strong><small>CSDN / AtomGit · 国内直连高速</small></span>
@@ -399,12 +499,12 @@
             <p>进群交流插件玩法、获取最新动态，或扫码联系作者咨询 <strong>AI 程序定制 / 数据采集脚本 / 工作流集成</strong>。</p>
             <div class="qr-duo">
               <div class="qr-mini">
-                <img src="images/wechat_contact_qr.jpg" alt="作者微信二维码" data-lightbox data-caption="作者微信：使用答疑 / AI 程序定制 / 脚本开发" loading="lazy" />
+                <img src="images/wechat_contact_qr.jpg" alt="作者微信二维码" width="691" height="1024" data-lightbox data-caption="作者微信：使用答疑 / AI 程序定制 / 脚本开发" loading="lazy" decoding="async" />
                 <span>作者微信</span>
                 <small>长期有效</small>
               </div>
               <div class="qr-mini">
-                <img src="images/qq_group_qr.jpg" alt="QQ 交流群二维码" data-lightbox data-caption="QQ 交流群：数据采集运营插件交流群（群号 1132553822）" loading="lazy" />
+                <img src="images/qq_group_qr.jpg" alt="QQ 交流群二维码" width="1125" height="2000" data-lightbox data-caption="QQ 交流群：数据采集运营插件交流群（群号 1132553822）" loading="lazy" decoding="async" />
                 <span>QQ 交流群</span>
                 <small>1132553822</small>
               </div>
@@ -422,16 +522,18 @@
 
   <footer>
     <div class="container footer-inner">
-      <div>© 2026 星辰数科（<a href="https://luhalu.cn" target="_blank" rel="noopener">luhalu.cn</a>） · 仅作软件发布与使用文档展示</div>
+      <div>© 2026 星辰数科（<a href="https://luhalu.cn" target="_blank" rel="noopener">luhalu.cn</a>） · 仅作软件发布与使用文档展示 · 遵循各平台合规规范使用</div>
       <div class="footer-links">
         <a href="https://github.com/luhalucn/social-media-collector" target="_blank" rel="noopener">GitHub</a>
         <a href="https://gitcode.com/luhalucn/social-media-collector" target="_blank" rel="noopener">GitCode</a>
         <a href="https://gitee.com/luhalucn/social-media-collector" target="_blank" rel="noopener">Gitee</a>
+        <a href="https://luhalu.cn/doc/plugin-guide.html" target="_blank" rel="noopener">图文教程</a>
         <a href="https://luhalu.cn/doc/products.html" target="_blank" rel="noopener">全部产品</a>
       </div>
     </div>
   </footer>
 
+  <button type="button" class="back-top" id="back-top" aria-label="返回顶部" title="返回顶部">↑</button>
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
     <button type="button" class="lightbox-close" id="lightbox-close" aria-label="关闭">×</button>
     <img id="lightbox-img" src="" alt="" />
