@@ -18,7 +18,7 @@
 
 <p><a href="https://luhalucn.github.io/social-media-collector/">官网展示页 (GitHub Pages)</a> · <a href="https://luhalu.cn/doc/intro-plugin.html">产品详细介绍</a> · <a href="https://luhalu.cn/doc/plugin-guide.html">完整图文教程</a> · <a href="https://www.bilibili.com/video/BV1iNSjzmEpr/">B站视频演示</a> · <a href="https://gitcode.com/luhalucn/social-media-collector/releases">国内高速下载</a> · <a href="https://github.com/luhalucn/social-media-collector/releases/latest">GitHub 下载</a></p>
 
-<p><strong>全域数据采集与AI创作神器</strong> 是一款基于 <strong>WXT + Vue 3 + TypeScript + Element Plus</strong> 构建的 Chrome / Edge 浏览器扩展（Manifest V3）。无需部署复杂爬虫集群，即可在浏览器原生侧边栏中一站式完成<strong>国内社媒电商采集、欧美跨境出海选品、4 大创作者平台 AI 自动发布、评论获客工作流与本地 BI 词云报表导出</strong>，并原生支持通过 WebSocket / MCP 接入外部 AI 智能体。</p>
+<p><strong>全域数据采集与AI创作神器</strong> 是一款基于 <strong>WXT + Vue 3 + TypeScript + Element Plus</strong> 构建的 Chrome / Edge 浏览器扩展（Manifest V3）。<strong>全程在真实浏览器环境中拟人化模拟人工浏览、滚动与点击，不走协议破解、安全低风控</strong>，无需部署复杂爬虫集群，即可在原生侧边栏中一站式完成<strong>国内社媒电商采集、欧美跨境出海选品、4 大创作者平台 AI 自动发布、评论获客工作流与本地 BI 词云报表导出</strong>，并原生支持通过 WebSocket / MCP 接入外部 AI 智能体。</p>
 
 <br />
 
@@ -43,8 +43,8 @@
       <sub>智谱 GLM-4-Flash / OpenAI / 本地中枢<br />跨行业动态意向裁决与自动回复</sub>
     </td>
     <td width="33%" align="center" valign="top">
-      <h4>🛡️ 分流代理与防封</h4>
-      <sub>PAC 按平台独立 HTTP 代理<br />多标签主从隔离 · 验证码自愈</sub>
+      <h4>🛡️ 拟人采集防风控</h4>
+      <sub>模拟人工浏览与操作 · 安全低风险<br />PAC 分流代理 · 验证码即时暂停</sub>
     </td>
     <td width="33%" align="center" valign="top">
       <h4>📊 BI 大屏与 MCP 桥接</h4>
@@ -53,7 +53,7 @@
   </tr>
 </table>
 
-<p><code>本地存储优先</code> · <code>无损覆盖升级</code> · <code>17 大平台微内核</code> · <code>原生 Side Panel</code></p>
+<p><code>模拟人工低风控</code> · <code>本地存储优先</code> · <code>无损覆盖升级</code> · <code>17 大平台微内核</code> · <code>原生 Side Panel</code></p>
 
 </div>
 
@@ -140,7 +140,7 @@
       <h4>🌍 欧美跨境出海选品 (7 站)</h4>
       <ul>
         <li><b>TikTok</b>：视频/主页/图文/评论采集、多语言导出与 AI 回复</li>
-        <li><b>Amazon</b>：<code>/sp?seller=ID</code> 真实商家档案提取与 31 列报表</li>
+        <li><b>Amazon</b>：<code>/sp?seller=ID</code> 真实商家档案提取与 46 列报表</li>
         <li><b>泛欧 5 站</b>：eMAG · Cdiscount · ManoMano · BOL · Fyndiq</li>
         <li>多国货币清洗、类目规格分析图表与页数/深采精细控制</li>
       </ul>
@@ -168,12 +168,12 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h4>🛡️ 防风控与多标签隔离</h4>
+      <h4>🛡️ 模拟人工低风控与多标签隔离</h4>
       <ul>
+        <li><b>完全模拟人工操作</b>：不走协议破解，复用真实浏览器会话与拟人操作间隔</li>
         <li>真实 Chrome <code>tabId</code> 主从归属隔离，防多开抢跑与卸载误杀</li>
-        <li>PAC 按平台独立分流代理，跨境走代理、国内日常保持直连</li>
-        <li>验证码自动暂停并蜂鸣红框提醒，手动滑过后 1 秒无缝续采</li>
-        <li>Draft.js 安全 <code>DataTransfer</code> 粘贴，防评论区崩溃</li>
+        <li>PAC 按平台独立分流代理，跨境走代理、国内日常保持直连（防异地风控）</li>
+        <li>验证码自动暂停并提醒，手动通过后 1 秒无缝续采；Draft.js 安全粘贴防崩</li>
       </ul>
     </td>
     <td width="50%" valign="top">
@@ -193,7 +193,7 @@
 | 分类 | 平台 | 核心能力 |
 | :--- | :--- | :--- |
 | **国内社媒与电商 (5)** | 抖音、哔哩哔哩、小红书、淘宝/天猫、京东 | 关键词/主页/单品批量采集、楼中楼评论展开、无水印直链、历史已采免点击跳过、跨子域同步 |
-| **欧美跨境出海 (7)** | TikTok、Amazon、eMAG、Cdiscount、ManoMano、BOL、Fyndiq | 多国站点翻页、Amazon 真实商家主页提取、多语言/多币种清洗、规格图表、31 列标准导出 |
+| **欧美跨境出海 (7)** | TikTok、Amazon、eMAG、Cdiscount、ManoMano、BOL、Fyndiq | 多国站点翻页、Amazon 真实商家主页提取、多语言/多币种清洗、规格图表、46 列标准导出 |
 | **AI 创作者发布 (4)** | 抖音创作者、小红书创作者、微信视频号、CSDN | 主题自动成文、Canvas 大字报渲染、Shadow DOM 跨 Realm 注入、热词/BGM 关联、一键发布 |
 | **AI 对话与捕获 (1)** | Google Gemini (`gemini.google.com`) | 直接操控网页端发送消息、实时监测生成完成态并自动捕获完整回复 |
 

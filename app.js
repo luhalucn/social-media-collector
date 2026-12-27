@@ -1,4 +1,4 @@
-// 星辰数科 GitHub Pages 轻量交互脚本（零外部依赖）
+// 小途软件 GitHub Pages 轻量交互脚本（零外部依赖）
 (function () {
   const toastEl = document.getElementById('toast');
   let toastTimer = null;
