@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="images/logo.png" width="112" alt="全域数据采集与AI创作神器 Logo" />
+<img src="images/logo.png" width="112" alt="小途 AI 采发助手 Logo" />
 
-# 全域数据采集与AI创作神器
+# 小途 AI 采发助手
 
-<h3>把 17 大社媒、跨境与创作者平台，装进你的 Chrome / Edge 原生侧边栏</h3>
+<h3>浏览器侧边栏 · 17 大平台模拟人工采集 · AI 智能回复 · 自动发图文与视频</h3>
 
 <p>
   <a href="https://luhalu.cn/doc/plugin.html">
@@ -18,7 +18,7 @@
 
 <p><a href="https://luhalucn.github.io/social-media-collector/">官网展示页 (GitHub Pages)</a> · <a href="https://luhalu.cn/doc/intro-plugin.html">产品详细介绍</a> · <a href="https://luhalu.cn/doc/plugin-guide.html">完整图文教程</a> · <a href="https://www.bilibili.com/video/BV1iNSjzmEpr/">B站视频演示</a> · <a href="https://gitcode.com/luhalucn/social-media-collector/releases">国内高速下载</a> · <a href="https://github.com/luhalucn/social-media-collector/releases/latest">GitHub 下载</a></p>
 
-<p><strong>全域数据采集与AI创作神器</strong> 是一款基于 <strong>WXT + Vue 3 + TypeScript + Element Plus</strong> 构建的 Chrome / Edge 浏览器扩展（Manifest V3）。<strong>全程在真实浏览器环境中拟人化模拟人工浏览、滚动与点击，不走协议破解、安全低风控</strong>，无需部署复杂爬虫集群，即可在原生侧边栏中一站式完成<strong>国内社媒电商采集、欧美跨境出海选品、4 大创作者平台 AI 自动发布、评论获客工作流与本地 BI 词云报表导出</strong>，并原生支持通过 WebSocket / MCP 接入外部 AI 智能体。</p>
+<p><strong>小途 AI 采发助手</strong> 是一款基于 <strong>WXT + Vue 3 + TypeScript + Element Plus</strong> 构建的 Chrome / Edge 浏览器扩展（Manifest V3）。<strong>全程在真实浏览器环境中拟人化模拟人工浏览、滚动与点击，不走协议破解、安全低风控</strong>，无需部署复杂爬虫集群，即可在原生侧边栏中一站式完成<strong>国内社媒电商采集、欧美跨境出海选品、4 大创作者平台 AI 自动发布、评论获客工作流与本地 BI 词云报表导出</strong>，并原生支持通过 WebSocket / MCP 接入外部 AI 智能体。</p>
 
 <br />
 
@@ -120,7 +120,7 @@
 ## 核心特性全景
 
 <p align="center">
-  <img src="images/feature_mindmap.svg" alt="全域数据采集与AI创作神器功能全景图" width="100%" />
+  <img src="images/feature_mindmap.svg" alt="小途 AI 采发助手功能全景图" width="100%" />
 </p>
 
 ### 功能速览
@@ -241,7 +241,7 @@
 
 | 产品 | 定位 | 协同方式 |
 | :--- | :--- | :--- |
-| **全域数据采集与AI创作神器**（本项目） | 浏览器侧采集 / 获客 / 创作执行端 | 原生 Side Panel 操作 17 大平台，通过 WebSocket 连接插件中枢 |
+| **小途 AI 采发助手**（本项目） | 浏览器侧采集 / 获客 / 创作执行端 | 原生 Side Panel 操作 17 大平台，通过 WebSocket 连接插件中枢 |
 | **[插件中枢软件 · AI 与视频生成工作台](https://luhalu.cn/doc/ai-video.html)** | 本地 AI 网关 + 视频生产 + MCP 中枢 | 提供 82+ 工具调度、本地 AI 生成、自动出片回传发布 |
 | **[亚马逊商家详细信息采集软件](https://luhalu.cn/doc/amazon.html)** | 桌面端 24 国亚马逊商家深采引擎 | 补充大规模并发、AOD 跟卖与独立代理池批处理场景 |
 
