@@ -33,7 +33,7 @@
   <circle cx="600" cy="355" r="320" fill="url(#glow)"/>
 
   <!-- Header -->
-  <text x="600" y="48" text-anchor="middle" class="t title">全域数据采集与AI创作神器 · 功能全景图</text>
+  <text x="600" y="48" text-anchor="middle" class="t title">小途 AI 采发助手 · 功能全景图</text>
   <text x="600" y="72" text-anchor="middle" class="t subtitle">Chrome / Edge MV3 原生侧边栏 · 17 大平台微内核架构 · 采集 + 获客 + 创作 + MCP 一体化</text>
 
   <!-- Smooth Bezier Connectors -->
