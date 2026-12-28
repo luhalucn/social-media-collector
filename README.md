@@ -224,14 +224,25 @@
 | **Gitee（码云）** | 🇨🇳 国内备用镜像 | [前往 Gitee Releases 下载](https://gitee.com/luhalucn/social-media-collector/releases) |
 | **GitHub（主仓库）** | 🌍 全球 / 海外 / 跨境网络 | [前往 GitHub Releases 下载](https://github.com/luhalucn/social-media-collector/releases/latest) |
 
-### 2. ZIP 压缩包安装与无损覆盖升级
+### 2. 兼容浏览器与操作系统（一份 ZIP 通用）
+
+| 类别 | 兼容平台 / 浏览器 | 支持情况 |
+| :--- | :--- | :---: |
+| **主流桌面浏览器** | **Google Chrome 114+、Microsoft Edge 114+** | 原生满血（`sidePanel` 全支持） |
+| **其他 Chromium 浏览器** | **Brave、Vivaldi、Opera、Arc** 等 | 直接兼容（原包即用） |
+| **跨境防关联 / 指纹浏览器** | **AdsPower、比特浏览器、紫鸟、HubStudio** 等 | 高适配（适合多店铺/多账号） |
+| **国产双核浏览器** | 360 极速 / QQ / 搜狗（极速模式） | 视内核而定（旧内核走悬浮球/弹窗） |
+| **操作系统** | **Windows / macOS / Linux** | 全平台通用 |
+| **暂未原生适配** | Firefox（需单独出包）、Safari、手机浏览器 | 暂不推荐 |
+
+### 3. ZIP 压缩包安装与无损覆盖升级
 
 1. 从上方任一 **Releases** 入口下载最新版 `chrome-mv3.zip`（也可在 **[官网试用引导页](https://luhalu.cn/doc/plugin.html)** 查看新手图文步骤），解压至固定目录（如 `D:\Tools\chrome-mv3`）。
 2. 打开 Chrome `chrome://extensions/`（或 Edge `edge://extensions/`），开启右上角 **「开发者模式」**。
 3. 点击左上角 **「加载已解压的扩展程序」**，选择解压后的 `chrome-mv3` 文件夹，并将插件图标固定到工具栏。
 4. **版本无损升级**：下载新版 ZIP 直接解压覆盖原目录，在扩展管理页点击刷新图标即可，**本地数据、AI 配置与登录态全量保留**。
 
-### 3. 三步开始采集 / 创作
+### 4. 三步开始采集 / 创作
 
 1. **打开目标网站并登录**：进入任意支持的 17 大平台网页，点击插件弹窗完成扫码登录（可按需领取试用时长）。
 2. **唤出原生侧边栏**：点击网页右侧边缘悬浮球（可上下拖拽）或打开浏览器 Side Panel，自动加载当前平台专属控制台。
